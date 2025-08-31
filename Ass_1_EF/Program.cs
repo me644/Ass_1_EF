@@ -9,6 +9,7 @@
 
             /// i am not make mapping in  db oof table that has comppsite primary keys
             /// as stu_course
+            /// 
             
         }
     }
